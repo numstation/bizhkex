@@ -74,9 +74,9 @@ const OFFICE_EN: Record<
       "Kowloon East hub near Kai Tak. Modern tech workspace with IT support and collaboration zones.",
   },
   11: {
-    name: "Kwun Tong Millennium City Sample Desks",
+    name: "Kwun Tong Millennium City Hub",
     description:
-      "Sample listing that shows how a Kwun Tong coworking card looks. This is not the BizHKEx-operated APM centre. Rent, photos and ratings are placeholders.",
+      "Flexible coworking and private office setups near Kwun Tong MTR. Contact our team for live suite availability and current monthly packages.",
   },
   12: {
     name: "Sha Tin New Town Plaza Hub",

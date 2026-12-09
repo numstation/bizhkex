@@ -6,6 +6,7 @@ import { Link } from "wouter";
 import SiteNav from "@/components/SiteNav";
 import Footer from "@/components/Footer";
 import OfficeListingCard from "@/components/OfficeListingCard";
+import MarketBenchmarks from "@/components/MarketBenchmarks";
 import { Button } from "@/components/ui/button";
 import { useWhatsApp } from "@/contexts/WhatsAppContext";
 import { useLocale } from "@/contexts/LocaleContext";
@@ -206,6 +207,8 @@ export default function Offices() {
             </div>
           </div>
         )}
+
+        <MarketBenchmarks />
       </section>
 
       <Footer variant={theme.footerVariant} />

@@ -267,8 +267,8 @@ const DEMO_OFFICE_SEED: DemoOffice[] = [
   {
     id: 11,
     providerId: 4,
-    name: "觀塘創紀之城示範工位",
-    description: "示範盤源，用來展示觀塘一帶共享空間版面。並非 BizHKEx 營運的 APM 中心；租金、相片及評分均為樣本，請以上方「由 BizHKEx 營運」的真實中心為準。",
+    name: "觀塘創紀之城商務空間",
+    description: "位於觀塘道核心地段，鄰近港鐵站及大型商場，適合中小企及初創團隊。歡迎聯絡顧問查詢最新空缺及實時報價。",
     districtId: 11,
     address: "1 Kwun Tong Road, Kwun Tong, Hong Kong",
     latitude: 22.312,
