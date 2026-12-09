@@ -193,10 +193,20 @@ export default function OfficeDetail() {
                 </div>
               )}
 
-              {meta.priceOnRequest && (
+              {Number(office.basePrice) > 0 ? (
                 <p className="text-lg font-bold text-emerald-700">
-                  {meta.isSample ? t.trust.samplePriceOnRequest : t.trust.priceOnRequest}
+                  {meta.priceOnRequest || meta.isSample
+                    ? locale === "zh"
+                      ? `參考租金 ${t.common.hkd}${Number(office.basePrice).toLocaleString()}${t.offices.perMonth}起（實價視人數及租期而定）`
+                      : `Ref. from ${t.common.hkd}${Number(office.basePrice).toLocaleString()}${t.offices.perMonth} (exact quote by team size & term)`
+                    : `${t.common.hkd}${Number(office.basePrice).toLocaleString()}${t.offices.perMonth}`}
                 </p>
+              ) : (
+                meta.priceOnRequest && (
+                  <p className="text-lg font-bold text-emerald-700">
+                    {meta.isSample ? t.trust.samplePriceOnRequest : t.trust.priceOnRequest}
+                  </p>
+                )
               )}
               {meta.awaitingPhotos && (
                 <p className="text-sm text-gray-500">{t.trust.amenityPlaceholder}</p>

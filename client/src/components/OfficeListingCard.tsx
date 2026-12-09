@@ -80,11 +80,15 @@ export default function OfficeListingCard({ office }: { office: OfficeCardData }
           )}
           <div className="mt-auto flex items-center justify-between gap-3">
             <span className={`font-semibold ${theme.accent}`}>
-              {meta.priceOnRequest
-                ? meta.isSample
+              {Number(office.basePrice) > 0
+                ? meta.priceOnRequest || meta.isSample
+                  ? locale === "zh"
+                    ? `參考 ${t.common.hkd}${Number(office.basePrice).toLocaleString()}${t.offices.perMonth}起`
+                    : `Ref. ${t.common.hkd}${Number(office.basePrice).toLocaleString()}${t.offices.perMonth}+`
+                  : `${t.common.hkd}${Number(office.basePrice).toLocaleString()}${t.offices.perMonth}`
+                : meta.isSample
                   ? t.trust.samplePriceOnRequest
-                  : t.trust.priceOnRequest
-                : `${t.common.hkd}${Number(office.basePrice).toLocaleString()}${t.offices.perMonth}`}
+                  : t.trust.priceOnRequest}
             </span>
             <span className={`${theme.accent} text-sm flex items-center gap-1 shrink-0`}>
               {t.offices.viewDetails} <ChevronRight size={14} />
