@@ -18,76 +18,76 @@ export type ProviderPitchContent = {
 
 const CONTENT: Record<Locale, ProviderPitchContent> = {
   zh: {
-    kicker: "中心營運商上架",
-    title: "將你的商務中心放到 BizHKEx",
+    kicker: "商務中心及生意放盤合作",
+    title: "免費上架至 BizHKEx，直接對接高意向租客與買家",
     subtitle:
-      "我哋自己營運觀塘友邦九龍大樓（Landmark East，巧明街100號）同觀塘 APM（創紀之城五期，觀塘道418號），同時招募其他中心。你提交資料後進入審核隊列，通過先會公開，租客查詢先會轉介俾你。",
+      "無論你是香港商務中心營運商、寫字樓業主，還是有意轉讓業務的東主，BizHKEx 幫你節省前期廣告開支。提交資料後由專人覆核上架，為你精準配對已篩選的企業租客或實盤買家。",
     commission:
-      "寫字樓成功配對只向業主、營運商或中心收取約 5–10%，租客 0%。未成交、未獲審核通過，都不收費，亦不會自動上架。生意頂讓則買賣雙方收費。",
-    primaryCta: "提交中心資料",
-    secondaryCta: "WhatsApp 我哋",
-    stepsTitle: "上架點樣運作",
+      "零前期上架費或廣告費。寫字樓配對僅於成功簽約後向營運商／業主收取約 5–10% 佣金（租客 0%）；生意頂讓則於成交後方按約定收取服務費。",
+    primaryCta: "立即免費申請上架",
+    secondaryCta: "WhatsApp 專人查詢",
+    stepsTitle: "三步完成上架",
     steps: [
       {
-        title: "1. 提交中心資料",
-        body: "講你的中心名稱、地區同簡單介紹。可選附相片。系統可以整理一份草稿俾你睇，但草稿唔係公開盤源。",
+        title: "1. 提交中心或業務基本資料（約 2 分鐘）",
+        body: "填寫地區、簡介及聯絡方式，可選擇上載相片。系統會即時為你生成專業放盤草稿作預覽，草稿不會對外公開。",
       },
       {
-        title: "2. 進入審核隊列",
-        body: "申請狀態為待覆核。團隊會核對中心是否真實、租金同相片是否可以公開。審核期間後台登入未開放。",
+        title: "2. 專人覆核與保密把關",
+        body: "團隊會於 1–2 個工作天內核實盤源真實性及租金／財務摘要。生意頂讓項目預設採用匿名展示，保障現有營運及員工私隱。",
       },
       {
-        title: "3. 通過後先接收查詢",
-        body: "通過之後先會出現喺公開辦公室列表。寫字樓成交先向中心計算約 5–10% 成功佣金，租客 0%。",
+        title: "3. 正式上架・接收已篩選查詢",
+        body: "核准後盤源即進入公開列表，我們會先篩選租客或買家的預算及入伙／收購意向，再轉介給你安排睇樓或洽談。未成交絕不收費。",
       },
     ],
-    pointsTitle: "你會得到咩",
+    pointsTitle: "成為 BizHKEx 合作夥伴的優勢",
     points: [
-      "租客配對查詢，而唔使自己逐個打廣告",
-      "寫字樓成功先向中心收費，範圍約 5–10%，租客 0%",
-      "同 BizHKEx 自家中心一齊出現，但會標明營運方",
-      "生意轉讓可以用同一個入口提交，先覆核後上架；成交時買家同賣家雙方都要付約 5–10%",
+      "零前期廣告成本：毋須自行投放 Google 或社交媒體廣告，直接獲取高意向查詢",
+      "按結果付費：寫字樓僅於成功簽約後收取約 5–10% 成功佣金，租客 0% 收費",
+      "生意賣家專屬保密機制：隱藏商號及精確地址，只對接經初步核實的買家",
+      "免費整理專業文案與估算摘要：節省編寫中英文盤源介紹的時間",
     ],
-    reviewTitle: "點解唔會即時上架？",
+    reviewTitle: "為何採用先審核後上架機制？",
     reviewBody:
-      "草稿、估算租金同系統整理文案只供內部覆核。未核准的內容不會進入辦公室或生意轉讓的公開列表，以免訪客見到未核實的盤。",
-    contact: "想先傾？WhatsApp +852 3565 3138 或電郵 info@bizhkex.com。",
+      "嚴格把關能確保平台上每個盤源及財務摘要均屬真實可靠，大幅提升租客與買家的信任度及查詢轉化率，避免無效或低質素查詢浪費你的時間。",
+    contact: "想先了解合作詳情或批量上架？歡迎 WhatsApp +852 3565 3138 或電郵 info@bizhkex.com。",
   },
   en: {
-    kicker: "List your centre",
-    title: "Put your serviced centre on BizHKEx",
+    kicker: "Partner With BizHKEx",
+    title: "List Your Serviced Centre or Business for Free",
     subtitle:
-      "We operate AIA Kowloon Tower at Landmark East, 100 How Ming Street, Kwun Tong, and APM at Millennium City 5, 418 Kwun Tong Road. We are also recruiting other operators. Your submission joins a review queue. It goes live, and leads are passed to you, only after we approve it.",
+      "Whether you operate a Hong Kong serviced office, own commercial space, or are looking to exit an existing business, BizHKEx connects you directly with pre-qualified tenants and vetted buyers — with zero upfront marketing cost.",
     commission:
-      "Serviced-office success fees of about 5–10% are charged to the landlord, operator or centre only. Tenants pay 0%. Nothing is charged before a completed deal, and nothing is auto-published. Business transfers are charged to both buyer and seller.",
-    primaryCta: "Submit your centre",
-    secondaryCta: "WhatsApp us",
-    stepsTitle: "How listing works",
+      "No listing fees and no upfront ad spend. Serviced-office deals carry a 5–10% success fee paid by the operator/landlord only upon lease signing (0% for tenants). Business transfers charge success commission only upon closing.",
+    primaryCta: "Submit Your Listing",
+    secondaryCta: "WhatsApp Our Team",
+    stepsTitle: "How Onboarding Works",
     steps: [
       {
-        title: "1. Send your centre details",
-        body: "Name, district and a short description. Photos are optional. A draft can be prepared for you to read. That draft is not a public listing.",
+        title: "1. Submit basic details in 2 minutes",
+        body: "Enter your district, summary and contact info, plus optional photos. Our tool prepares a structured draft preview for you — nothing is published publicly yet.",
       },
       {
-        title: "2. Join the review queue",
-        body: "Status stays pending while we check that the centre is real and that prices and photos are ready to show. Dashboard login stays closed until approval.",
+        title: "2. Verification & confidentiality check",
+        body: "Our team reviews centre pricing or business financials within 1–2 working days. Business transfers are listed anonymously by default to protect your staff, customers and operations.",
       },
       {
-        title: "3. Go live, then take enquiries",
-        body: "After approval the centre can appear on the public office list. The success fee of about 5–10% is charged to the centre only when a deal completes. Tenants pay 0%.",
+        title: "3. Go live & receive qualified leads",
+        body: "Once approved, we screen enquiries by budget, headcount and timeline before connecting them to you for viewings or confidential discussions. No deal, no fee.",
       },
     ],
-    pointsTitle: "What you get",
+    pointsTitle: "Why Operators & Owners List on BizHKEx",
     points: [
-      "Tenant enquiries without buying ads yourself",
-      "A success fee of about 5–10%, charged to the centre only — tenants pay 0%",
-      "A place beside BizHKEx-operated centres, with the operator labelled",
-      "The same intake for business transfers — review first, publish after. Both buyer and seller pay about 5–10% on completion",
+      "Zero upfront ad spend — capture high-intent SME enquiries without managing your own campaigns",
+      "Pure pay-on-success model: 5–10% fee only when a lease signs (0% for office tenants)",
+      "Strict confidentiality for business sellers — brand name and exact unit stay hidden until buyer vetting",
+      "Bilingual EN/ZH listing copy prepared for you, saving time across multiple units",
     ],
-    reviewTitle: "Why it does not go live immediately",
+    reviewTitle: "Why we review every submission before publishing",
     reviewBody:
-      "Draft copy, estimated rents and generated text stay with the review team. Unapproved material is not added to the public office or business-transfer lists.",
-    contact: "Prefer to talk first? WhatsApp +852 3565 3138 or email info@bizhkex.com.",
+      "Keeping unverified drafts off the public marketplace protects listing quality and ensures tenants and buyers trust the figures they see — resulting in higher-quality enquiries for your team.",
+    contact: "Have multiple locations or want to discuss a partnership? WhatsApp +852 3565 3138 or email info@bizhkex.com.",
   },
 };
 
