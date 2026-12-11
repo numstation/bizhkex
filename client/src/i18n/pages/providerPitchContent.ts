@@ -51,7 +51,7 @@ const CONTENT: Record<Locale, ProviderPitchContent> = {
     reviewTitle: "為何採用先審核後上架機制？",
     reviewBody:
       "嚴格把關能確保平台上每個盤源及財務摘要均屬真實可靠，大幅提升租客與買家的信任度及查詢轉化率，避免無效或低質素查詢浪費你的時間。",
-    contact: "想先了解合作詳情或批量上架？歡迎 WhatsApp +852 3565 3138 或電郵 info@bizhkex.com。",
+    contact: "想先了解合作詳情或批量上架？歡迎 WhatsApp +852 3583 1366 或電郵 info@bizhkex.com。",
   },
   en: {
     kicker: "Partner With BizHKEx",
@@ -87,7 +87,7 @@ const CONTENT: Record<Locale, ProviderPitchContent> = {
     reviewTitle: "Why we review every submission before publishing",
     reviewBody:
       "Keeping unverified drafts off the public marketplace protects listing quality and ensures tenants and buyers trust the figures they see — resulting in higher-quality enquiries for your team.",
-    contact: "Have multiple locations or want to discuss a partnership? WhatsApp +852 3565 3138 or email info@bizhkex.com.",
+    contact: "Have multiple locations or want to discuss a partnership? WhatsApp +852 3583 1366 or email info@bizhkex.com.",
   },
 };
 

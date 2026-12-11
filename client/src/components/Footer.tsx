@@ -71,8 +71,8 @@ export default function Footer({ variant = "light" }: FooterProps) {
                 {t.footer.contact}
               </h4>
               <div className="space-y-2 text-sm text-muted-foreground">
-                <a href="tel:+85235653138" className="block hover:text-foreground transition-colors">
-                  +852 3565 3138
+                <a href="tel:+85235831366" className="block hover:text-foreground transition-colors">
+                  +852 3583 1366
                 </a>
                 <a href="mailto:info@bizhkex.com" className="block hover:text-foreground transition-colors">
                   info@bizhkex.com
@@ -101,9 +101,9 @@ export default function Footer({ variant = "light" }: FooterProps) {
             <h3 className="text-base font-medium tracking-tight text-foreground">{t.meta.siteName}</h3>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-sm">{t.footer.tagline}</p>
             <div className="space-y-2 pt-1 text-sm text-muted-foreground">
-              <a href="tel:+85235653138" className="flex items-center gap-2 hover:text-foreground transition-colors">
+              <a href="tel:+85235831366" className="flex items-center gap-2 hover:text-foreground transition-colors">
                 <Phone className="w-3.5 h-3.5" />
-                +852 3565 3138
+                +852 3583 1366
               </a>
               <a href="mailto:info@bizhkex.com" className="flex items-center gap-2 hover:text-foreground transition-colors">
                 <Mail className="w-3.5 h-3.5" />

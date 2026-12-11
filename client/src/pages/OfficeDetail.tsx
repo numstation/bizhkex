@@ -385,8 +385,8 @@ export default function OfficeDetail() {
               <div className="space-y-3 text-sm text-gray-600">
                 <div className="flex items-center gap-3">
                   <Phone size={16} className="text-emerald-600" />
-                  <a href="tel:+85235653138" className="hover:text-emerald-700 transition-colors">
-                    +852 3565 3138
+                  <a href="tel:+85235831366" className="hover:text-emerald-700 transition-colors">
+                    +852 3583 1366
                   </a>
                 </div>
                 <div className="flex items-start gap-3">

@@ -121,7 +121,7 @@ function App() {
     <ErrorBoundary>
       <ThemeProvider defaultTheme="auto" switchable>
         <LocaleProvider>
-          <WhatsAppProvider phoneNumber="85235653138">
+          <WhatsAppProvider phoneNumber="85235831366">
             <TooltipProvider>
               <Toaster />
               <Router />

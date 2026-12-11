@@ -15,7 +15,7 @@ const CONTENT: Record<Locale, TermsContent> = {
         title: "1. Who you are contracting with",
         paragraphs: [
           "These terms govern use of the BizHKEx website. The registered legal entity is not stated on this page yet.",
-          "[Chris: insert the registered legal entity name, Business Registration (BR) number and registered office address. No BR number is invented here. Until then, contact BizHKEx at info@bizhkex.com or +852 3565 3138.]",
+          "[Chris: insert the registered legal entity name, Business Registration (BR) number and registered office address. No BR number is invented here. Until then, contact BizHKEx at info@bizhkex.com or +852 3583 1366.]",
           "By using the site you agree to these terms. If you do not agree, please stop using the service.",
         ],
       },
@@ -85,7 +85,7 @@ const CONTENT: Record<Locale, TermsContent> = {
       },
       {
         title: "11. Contact",
-        paragraphs: ["Questions about these terms: info@bizhkex.com or +852 3565 3138. Centre operators may also write to providers@bizhkex.com."],
+        paragraphs: ["Questions about these terms: info@bizhkex.com or +852 3583 1366. Centre operators may also write to providers@bizhkex.com."],
       },
     ],
   },
@@ -97,7 +97,7 @@ const CONTENT: Record<Locale, TermsContent> = {
         title: "1. 合約對方（法律實體待填）",
         paragraphs: [
           "本條款規管 BizHKEx 網站的使用。註冊法律實體尚未在本頁列明。",
-          "[Chris：請填入註冊法律實體全名、商業登記號碼（BR）及註冊地址。本頁沒有編造 BR 號碼。填入之前，請以 BizHKEx、info@bizhkex.com 或 +852 3565 3138 聯絡。]",
+          "[Chris：請填入註冊法律實體全名、商業登記號碼（BR）及註冊地址。本頁沒有編造 BR 號碼。填入之前，請以 BizHKEx、info@bizhkex.com 或 +852 3583 1366 聯絡。]",
           "使用本網站即表示你同意本條款。如不同意，請停止使用。",
         ],
       },
@@ -162,7 +162,7 @@ const CONTENT: Record<Locale, TermsContent> = {
       {
         title: "11. 聯絡",
         paragraphs: [
-          "條款查詢：info@bizhkex.com 或 +852 3565 3138。中心營運商亦可電郵 providers@bizhkex.com。",
+          "條款查詢：info@bizhkex.com 或 +852 3583 1366。中心營運商亦可電郵 providers@bizhkex.com。",
         ],
       },
     ],

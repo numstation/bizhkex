@@ -17,7 +17,7 @@ const WhatsAppContext = createContext<WhatsAppContextValue | null>(null);
 
 export function WhatsAppProvider({
   children,
-  phoneNumber = "85235653138",
+  phoneNumber = "85235831366",
 }: {
   children: ReactNode;
   phoneNumber?: string;

@@ -3,4 +3,4 @@ export function getTeamInboxEmail(): string {
   return process.env.INQUIRY_NOTIFY_EMAIL ?? "info@bizhkex.com";
 }
 
-export const SITE_PHONE = "+852 3565 3138";
+export const SITE_PHONE = "+852 3583 1366";

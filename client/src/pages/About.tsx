@@ -81,8 +81,8 @@ export default function About() {
               <a href="mailto:info@bizhkex.com" className="hover:text-white transition-colors">
                 info@bizhkex.com
               </a>
-              <a href="tel:+85235653138" className="hover:text-white transition-colors">
-                +852 3565 3138
+              <a href="tel:+85235831366" className="hover:text-white transition-colors">
+                +852 3583 1366
               </a>
               <a href="mailto:providers@bizhkex.com" className="hover:text-white transition-colors">
                 providers@bizhkex.com

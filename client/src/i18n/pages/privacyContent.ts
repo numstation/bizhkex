@@ -15,7 +15,7 @@ const CONTENT: Record<Locale, PrivacyContent> = {
         title: "1. Who is responsible (legal entity to be confirmed)",
         paragraphs: [
           "This website is operated under the BizHKEx brand. The registered company name and Hong Kong Business Registration number are not published on this page yet.",
-          "[Chris: insert the registered legal entity name, Business Registration (BR) number and registered office address. No BR number is invented here. Until that is filled in, personal-data requests go to info@bizhkex.com or +852 3565 3138.]",
+          "[Chris: insert the registered legal entity name, Business Registration (BR) number and registered office address. No BR number is invented here. Until that is filled in, personal-data requests go to info@bizhkex.com or +852 3583 1366.]",
           "This policy is written with the Hong Kong Personal Data (Privacy) Ordinance (Cap. 486, PDPO) in mind. It explains why we collect personal data, how we use it, how long we keep it, and how you can request access or correction. It is not formal legal advice.",
         ],
       },
@@ -84,7 +84,7 @@ const CONTENT: Record<Locale, PrivacyContent> = {
       },
       {
         title: "11. Contact",
-        paragraphs: ["Questions about this policy: info@bizhkex.com or +852 3565 3138."],
+        paragraphs: ["Questions about this policy: info@bizhkex.com or +852 3583 1366."],
       },
     ],
   },
@@ -96,7 +96,7 @@ const CONTENT: Record<Locale, PrivacyContent> = {
         title: "1. 資料使用者（法律實體待營運方填入）",
         paragraphs: [
           "本網站以 BizHKEx 品牌營運。登記公司名稱及香港商業登記號碼尚未在本頁公開。",
-          "[Chris：請填入註冊法律實體全名、商業登記號碼（BR）及註冊地址。本頁沒有編造 BR 號碼。填入之前，個人資料查詢請聯絡 info@bizhkex.com 或 +852 3565 3138。]",
+          "[Chris：請填入註冊法律實體全名、商業登記號碼（BR）及註冊地址。本頁沒有編造 BR 號碼。填入之前，個人資料查詢請聯絡 info@bizhkex.com 或 +852 3583 1366。]",
           "本政策按香港《個人資料（私隱）條例》（第486章，PDPO）的保障資料原則草擬，說明收集目的、使用、保存、查閱及改正。本頁並非正式法律意見。",
         ],
       },
@@ -165,7 +165,7 @@ const CONTENT: Record<Locale, PrivacyContent> = {
       },
       {
         title: "11. 聯絡",
-        paragraphs: ["如對本政策有疑問：info@bizhkex.com 或 +852 3565 3138。"],
+        paragraphs: ["如對本政策有疑問：info@bizhkex.com 或 +852 3583 1366。"],
       },
     ],
   },
