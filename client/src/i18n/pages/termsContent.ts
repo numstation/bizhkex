@@ -22,7 +22,7 @@ const CONTENT: Record<Locale, TermsContent> = {
       {
         title: "2. What the platform does",
         paragraphs: [
-          "BizHKEx introduces serviced-office enquiries and business-transfer enquiries. We operate some centres ourselves, we may list partner centres after review, and we also show labelled sample listings so the layout can be browsed. A sample is not a live offer. Rents and financial figures on samples are placeholders until confirmed.",
+          "BizHKEx introduces serviced-office enquiries and business-transfer enquiries. We list verified partner centres after review, and we also show labelled market reference profiles so districts can be compared. A reference profile is not a live offer until availability and pricing are confirmed.",
           "A match, a viewing or an introduction is not itself a lease or a sale. The contract is between you and the centre operator, landlord, seller or buyer, as the case may be.",
         ],
       },
@@ -30,14 +30,14 @@ const CONTENT: Record<Locale, TermsContent> = {
         title: "3. Fees",
         paragraphs: [
           "Serviced offices and coworking: a success commission of about 5–10% is charged only to the landlord, operator or centre provider. The tenant or renter pays 0%. The exact percentage is confirmed in writing before a deal completes. Nothing is charged merely for browsing or for submitting an inquiry.",
-          "Business transfers (生意頂讓): both the buyer and the seller pay a success commission when a transfer completes. Unless a different figure is agreed in writing, the range is about 5–10%. Submitting an inquiry or asking for a financial pack has no extra fee. Sample figures are not verified accounts.",
+          "Business transfers (生意頂讓): both the buyer and the seller pay a success commission when a transfer completes. Unless a different figure is agreed in writing, the range is about 5–10%. Submitting an inquiry or asking for a financial pack has no extra fee. Reference figures are not verified accounts.",
           "There is no fee before a deal completes, and an unapproved listing is not published.",
         ],
       },
       {
         title: "4. Listings and accuracy",
         paragraphs: [
-          "Operator centres are described as operated by BizHKEx. Partner listings appear only after review. Sample listings are badged and must not be treated as available stock or as audited financials.",
+          "Verified listings are badged accordingly, partner listings appear only after review, and market reference profiles are labelled and must not be treated as live stock or audited financials.",
           "The site may contain technical, typographical or photographic errors. We do not warrant that every figure is complete or current. Confirmed office rents are given on request. You should verify licences, leases and accounts before you commit to a transfer.",
         ],
       },
@@ -104,7 +104,7 @@ const CONTENT: Record<Locale, TermsContent> = {
       {
         title: "2. 平台做甚麼",
         paragraphs: [
-          "BizHKEx 轉介服務式辦公室查詢及生意頂讓查詢。部分中心由我們營運，合作中心經覆核後先上架，同時亦展示已標明的示範盤源，方便瀏覽版面。示範盤源不是在租或在售要約。示範盤上的租金及財務數字在確認前都是樣本。",
+          "BizHKEx 轉介服務式辦公室查詢及生意頂讓查詢。合作中心經覆核後先上架，同時亦展示已標明的市場參考盤源，方便比較不同地區行情。參考盤源在確認空缺及報價前並非即時要約。",
           "配對、帶看或介紹本身不是租約或買賣合約。合約由你與中心營運商、業主、賣家或買家（視情況而定）簽訂。",
         ],
       },
@@ -112,14 +112,14 @@ const CONTENT: Record<Locale, TermsContent> = {
         title: "3. 收費",
         paragraphs: [
           "服務式辦公室及共享空間：成功佣金約 5–10%，只向業主、營運商或中心收取。租客或承租人 0%。確實百分比會在成交前以書面確認。瀏覽或提交查詢本身不另收費。",
-          "生意頂讓：成交時買家與賣家雙方都要付成功佣金。除非另有書面約定，範圍約 5–10%。提交查詢或索取財務資料不另收費。示範盤上的數字並非已核實帳目。",
+          "生意頂讓：成交時買家與賣家雙方都要付成功佣金。除非另有書面約定，範圍約 5–10%。提交查詢或索取財務資料不另收費。參考案例上的數字並非已核實帳目。",
           "未成交不收費。未獲審核的資料不會公開上架。",
         ],
       },
       {
         title: "4. 盤源及準確性",
         paragraphs: [
-          "由 BizHKEx 營運的中心會如此標示。合作盤源只在覆核後出現。示範盤源有標籤，不應視為可即租貨盤或經審計的財務。",
+          "已核實的真實盤源會作相應標示，合作盤源只在覆核後出現。市場參考盤源有標籤，不應視為可即租貨盤或經審計的財務。",
           "網站可能有技術、排版或相片錯誤。我們不保證每一項數字都完整或最新。寫字樓確認租金會在查詢時提供。決定頂讓前，請自行核實牌照、租約及帳目。",
         ],
       },

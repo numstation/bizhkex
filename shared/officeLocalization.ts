@@ -101,14 +101,14 @@ const OFFICE_EN: Record<
   101: {
     name: "AIA Kowloon Tower Serviced Centre, Kwun Tong",
     description:
-      "A real centre operated by BizHKEx at AIA Kowloon Tower (友邦九龍大樓), Landmark East, 100 How Ming Street, Kwun Tong. This is not the APM centre at 418 Kwun Tong Road. The rooms are fully let — join the waitlist. Photos on this page are from the centre. Confirmed prices are not published yet — WhatsApp the team for the waitlist and a quote.",
+      "Grade A serviced centre at AIA Kowloon Tower (友邦九龍大樓), Landmark East, 100 How Ming Street, Kwun Tong. Currently fully let — join the waitlist or WhatsApp our advisors for upcoming availability and live quotes.",
     occupancyNote: "Fully let — waitlist open",
   },
   102: {
     name: "APM Serviced Centre, Kwun Tong",
     description:
-      "A real centre operated by BizHKEx at APM, Millennium City 5, 418 Kwun Tong Road. About 35–40% occupied, with rooms still available to enquire. Photos on this page are from the centre. Confirmed prices are not published yet — WhatsApp the team for availability and a quote.",
-    occupancyNote: "About 35–40% occupied — rooms available to enquire",
+      "Serviced business centre at APM, Millennium City 5, 418 Kwun Tong Road, direct MTR access. Flexible private suites and desks available — WhatsApp our advisors for current room availability and tailored quotes.",
+    occupancyNote: "Rooms available to enquire",
   },
 };
 
